@@ -1,0 +1,643 @@
+﻿S/T code,S/T name,GCCSA code,GCCSA name,SA4 code,SA4 name,SA3 code,SA3 name,SA2 code,SA2 name,2024pop,5popchange,Affordability,Index
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021007,Braidwood,4484,0.063063063,Severely Unaffordable,8.619600206
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021008,Karabar,8446,-0.006352941,Severely Unaffordable,5.27091161
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021009,Queanbeyan,11373,-0.00828392,Seriously Unaffordable,4.937653255
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021010,Queanbeyan - East,5132,0.001170503,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021012,Queanbeyan West - Jerrabomberra,12877,-0.006020841,Severely Unaffordable,6.025345907
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021610,Googong,8497,0.890322581,Moderately Unaffordable,3.432999593
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10102,Queanbeyan,101021611,Queanbeyan Surrounds,17664,0.09864411,Severely Unaffordable,7.143724342
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10103,Snowy Mountains,101031013,Bombala,2469,0.008578431,Moderately Unaffordable,3.703218052
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10103,Snowy Mountains,101031014,Cooma,6716,-0.023127273,Severely Unaffordable,5.49054738
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10103,Snowy Mountains,101031015,Cooma Surrounds,3554,0.052725118,Severely Unaffordable,7.114167255
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10103,Snowy Mountains,101031016,Jindabyne - Berridale,8557,0.12978611,Impossibly Unaffordable,10.13068065
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041017,Batemans Bay,8653,0.044039575,Impossibly Unaffordable,11.64202345
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041018,Batemans Bay - South,9069,0.045056465,Impossibly Unaffordable,9.398931898
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041019,Bega - Tathra,9009,0.029129541,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041020,Bega-Eden Hinterland,9824,0.062973382,Impossibly Unaffordable,10.4573883
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041021,Broulee - Tomakin,3932,0.096486336,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041022,Deua - Wadbilliga,41,0.171428571,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041023,Eden,3459,0.038115246,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041024,Eurobodalla Hinterland,3700,0.086956522,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041025,Merimbula - Tura Beach,11616,0.030243902,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041026,Moruya - Tuross Head,8684,0.038010997,Impossibly Unaffordable,9.454597294
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10104,South Coast,101041027,Narooma - Bermagui,10016,0.049785138,Impossibly Unaffordable,12.34709156
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10105,Goulburn - Mulwaree,101051539,Goulburn,25304,0.039392072,Severely Unaffordable,7.664800551
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10105,Goulburn - Mulwaree,101051540,Goulburn Surrounds,14258,0.065620329,Severely Unaffordable,7.373490708
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10106,Young - Yass,101061541,Yass,6816,0.006794682,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10106,Young - Yass,101061542,Yass Surrounds,13197,0.077570017,Severely Unaffordable,8.38867856
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10106,Young - Yass,101061543,Young,10971,-0.00281767,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,101,Capital Region,10106,Young - Yass,101061544,Young Surrounds,7769,0.029961554,Seriously Unaffordable,4.759604161
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011028,Avoca Beach - Copacabana,7570,-0.009680795,Impossibly Unaffordable,12.09527673
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011029,Box Head - MacMasters Beach,11213,0.010726519,Impossibly Unaffordable,14.47332295
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011030,Calga - Kulnura,4694,-0.024724704,Severely Unaffordable,8.031383132
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011031,Erina - Green Point,14680,-0.009713977,Severely Unaffordable,7.766285484
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011032,Gosford - Springfield,22599,0.105518051,Severely Unaffordable,7.023881305
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011033,Kariong,6490,-0.01217656,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011034,Kincumber - Picketts Valley,7590,-0.004067708,Severely Unaffordable,8.334977951
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011035,Narara,7344,0.040079309,Impossibly Unaffordable,9.105073661
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011036,Niagara Park - Lisarow,8264,0.002912621,Severely Unaffordable,7.340573843
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011037,Point Clare - Koolewong,6667,0.023645018,Severely Unaffordable,7.77983654
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011038,Saratoga - Davistown,7348,0.014076732,Impossibly Unaffordable,11.3116033
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011039,Terrigal - North Avoca,15437,0.061618871,Impossibly Unaffordable,11.50343908
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011040,Umina - Booker Bay - Patonga,25007,0.013413843,Impossibly Unaffordable,13.74351198
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011041,Wamberal - Forresters Beach,10862,0.03113727,Impossibly Unaffordable,14.12488772
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011042,Woy Woy - Blackwall,14554,0.005874629,Impossibly Unaffordable,9.019407678
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10201,Gosford,102011043,Wyoming,11339,-0.028696248,Severely Unaffordable,8.824961073
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021044,Bateau Bay - Killarney Vale,22990,0.005027322,Impossibly Unaffordable,10.15543968
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021045,Blue Haven - San Remo,11620,0.012989277,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021046,Budgewoi - Buff Point - Halekulani,9967,0.026679028,Impossibly Unaffordable,10.32607175
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021047,Chittaway Bay - Tumbi Umbi,16354,0.024494143,Severely Unaffordable,8.758301809
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021048,Gorokan - Kanwal - Charmhaven,22740,-0.005684303,Severely Unaffordable,7.993216013
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021049,Jilliby - Yarramalong,3566,0.024712644,Impossibly Unaffordable,13.89692586
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021050,Lake Munmorah - Mannering Park,11055,0.003449215,Impossibly Unaffordable,9.465575215
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021051,Ourimbah - Fountaindale,4927,-0.018916766,Impossibly Unaffordable,11.03964995
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021052,Summerland Point - Gwandalan,6915,0.099014622,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021053,The Entrance,16155,0.0144427,Impossibly Unaffordable,13.29293597
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021054,Toukley - Norah Head,9847,-0.027264645,Impossibly Unaffordable,10.13750242
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021055,Tuggerah - Kangy Angy,5296,-0.014880952,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021056,Warnervale - Wadalba,22353,0.213847407,Impossibly Unaffordable,9.034755819
+1,New South Wales,1GSYD,Greater Sydney,102,Central Coast,10202,Wyong,102021057,Wyong,9360,0.017833841,Severely Unaffordable,8.132216693
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10301,Bathurst,103011059,Bathurst - East,13334,0.109871816,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10301,Bathurst,103011060,Bathurst Surrounds,7043,0.011198851,Severely Unaffordable,8.424725487
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10301,Bathurst,103011061,Oberon,4844,0.009166667,Severely Unaffordable,6.128194977
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10301,Bathurst,103011612,Bathurst - South,10491,-0.037964237,Severely Unaffordable,5.076744841
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10301,Bathurst,103011613,Bathurst - West,14817,0.057526229,Severely Unaffordable,5.169365848
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021062,Condobolin,6351,-0.034655723,Affordable,2.766599475
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021063,Cowra,9138,-0.020158696,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021064,Cowra Surrounds,5772,0.026863547,Severely Unaffordable,5.064097229
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021065,Forbes,9990,-0.02849363,Moderately Unaffordable,3.989759226
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021066,Grenfell,3578,-0.011875173,Moderately Unaffordable,3.631849947
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021067,Parkes (NSW),11000,-0.014954777,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021068,Parkes Surrounds,3092,-0.08817458,Affordable,2.380474614
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10302,Lachlan Valley,103021069,West Wyalong,5423,-0.053412463,Affordable,2.66657758
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10303,Lithgow - Mudgee,103031070,Lithgow,12235,-0.039412735,Severely Unaffordable,7.336911784
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10303,Lithgow - Mudgee,103031071,Lithgow Surrounds,8511,0.004603399,Severely Unaffordable,6.473861535
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10303,Lithgow - Mudgee,103031072,Mudgee,12796,0.023434376,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10303,Lithgow - Mudgee,103031073,Mudgee Surrounds - East,3392,-0.015955904,Severely Unaffordable,5.704521138
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10303,Lithgow - Mudgee,103031074,Mudgee Surrounds - West,11393,0.049659112,Severely Unaffordable,7.615140203
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10303,Lithgow - Mudgee,103031075,Wollangambe - Wollemi,0,#DIV/0!,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10304,Orange,103041076,Blayney,7784,0.041895329,Severely Unaffordable,6.006241509
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10304,Orange,103041077,Orange,19121,-0.004684816,Severely Unaffordable,6.321288815
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10304,Orange,103041078,Orange - North,23856,0.069152512,Seriously Unaffordable,4.762583083
+1,New South Wales,1RNSW,Rest of NSW,103,Central West,10304,Orange,103041079,Orange Surrounds,12039,0.018269475,Severely Unaffordable,7.118864283
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10401,Clarence Valley,104011080,Grafton,19720,0.020651105,Severely Unaffordable,6.005919269
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10401,Clarence Valley,104011081,Grafton Surrounds,17755,0.127373167,Impossibly Unaffordable,10.29071117
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10401,Clarence Valley,104011082,Maclean - Yamba - Iluka,18241,0.066725146,Impossibly Unaffordable,11.32719315
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021083,Bellingen,6152,0.017532253,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021084,Coffs Harbour - North,18845,0.037434627,Severely Unaffordable,8.342640527
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021085,Coffs Harbour - South,11391,0.006805727,Impossibly Unaffordable,10.73454299
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021086,Coramba - Nana Glen - Bucca,4049,0.016315261,Impossibly Unaffordable,9.699069335
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021087,Dorrigo,3225,-0.015868172,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021088,Korora - Emerald Beach,10833,0.094574113,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021089,Sawtell - Boambee,20362,0.013892347,Impossibly Unaffordable,9.85482017
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021090,Urunga,4942,0.02680241,Impossibly Unaffordable,10.23820757
+1,New South Wales,1RNSW,Rest of NSW,104,Coffs Harbour - Grafton,10402,Coffs Harbour,104021091,Woolgoolga - Arrawarra,15048,0.097512946,Impossibly Unaffordable,10.2542044
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10501,Bourke - Cobar - Coonamble,105011092,Bourke - Brewarrina,3499,-0.085945664,Moderately Unaffordable,3.29927382
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10501,Bourke - Cobar - Coonamble,105011093,Cobar,4097,-0.086510591,Affordable,2.242605944
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10501,Bourke - Cobar - Coonamble,105011094,Coonamble,4077,-0.011636364,Affordable,1.691145275
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10501,Bourke - Cobar - Coonamble,105011095,Nyngan - Warren,4548,-0.058385093,Affordable,1.871672133
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10501,Bourke - Cobar - Coonamble,105011096,Walgett - Lightning Ridge,5784,-0.063471503,Affordable,0.998230174
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10502,Broken Hill and Far West,105021097,Broken Hill,17541,-0.014605921,Affordable,1.615864926
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10502,Broken Hill and Far West,105021098,Far West,2299,-0.062398042,Affordable,1.112258633
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031099,Coonabarabran,7946,-0.008113843,Moderately Unaffordable,3.363964063
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031100,Dubbo - East,10799,0.006899767,Moderately Unaffordable,3.878077358
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031101,Dubbo - South,20412,0.065511301,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031102,Dubbo - West,10901,0.090427128,Severely Unaffordable,6.009586153
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031103,Dubbo Surrounds,6146,0.04081287,Severely Unaffordable,6.199009841
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031104,Gilgandra,4409,-0.006086564,Moderately Unaffordable,3.632046792
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031105,Narromine,6501,-0.024752475,Moderately Unaffordable,3.702379479
+1,New South Wales,1RNSW,Rest of NSW,105,Far West and Orana,10503,Dubbo,105031106,Wellington,9122,0.011084017,Moderately Unaffordable,3.888268277
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011107,Branxton - Greta - Pokolbin,15349,0.306186708,Severely Unaffordable,5.965004409
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011108,Cessnock,24267,0.034090425,Severely Unaffordable,6.764751503
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011109,Cessnock Surrounds,9776,0.123936537,Impossibly Unaffordable,9.127225821
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011110,Dungog,9905,0.061742952,Severely Unaffordable,7.633422796
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011111,Kurri Kurri - Abermain,22814,0.186684005,Severely Unaffordable,5.953082991
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011112,Singleton,17447,0.031146572,Severely Unaffordable,5.154921792
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10601,Lower Hunter,106011113,Singleton Surrounds,5480,0.049004594,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021114,Maitland,9537,0.216764481,Severely Unaffordable,5.036852439
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021116,Maitland - North,9162,0.100804998,Severely Unaffordable,5.994367445
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021614,East Maitland - Metford,18260,0.002690681,Severely Unaffordable,5.822643667
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021615,Rutherford (North) - Aberglasslyn,19283,0.121822096,Seriously Unaffordable,4.858660198
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021616,Rutherford (South) - Telarah,9065,0.219561415,Severely Unaffordable,5.339391028
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021617,Tenambit - East Maitland,10469,0.059508147,Severely Unaffordable,8.099481678
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10602,Maitland,106021618,Thornton - Millers Forest,19023,0.438956127,Severely Unaffordable,8.178952521
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031119,Anna Bay,6791,0.103330626,Impossibly Unaffordable,13.8212309
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031120,Lemon Tree Passage - Tanilba Bay,7001,0.029104807,Impossibly Unaffordable,10.036059
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031121,Nelson Bay Peninsula,22043,0.006989493,Impossibly Unaffordable,10.86140353
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031122,Raymond Terrace,15255,0.056952816,Severely Unaffordable,6.941358119
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031123,Seaham - Woodville,5845,0.03985056,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031124,Tea Gardens - Hawks Nest,5806,0.060844144,Impossibly Unaffordable,9.767870703
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10603,Port Stephens,106031125,Williamtown - Medowie - Karuah,16615,0.142159896,Impossibly Unaffordable,10.83526066
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10604,Upper Hunter,106041126,Muswellbrook,12611,0.010334882,Seriously Unaffordable,4.239168065
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10604,Upper Hunter,106041127,Muswellbrook Surrounds,4206,0.032907662,Severely Unaffordable,5.335829683
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10604,Upper Hunter,106041128,Scone,6030,0.004665112,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,106,Hunter Valley exc Newcastle,10604,Upper Hunter,106041129,Scone Surrounds,8376,0.010739713,Severely Unaffordable,5.041009828
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011131,Dapto - Avondale,24765,0.018297697,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011132,Horsley - Kembla Grange,14086,0.342674674,Severely Unaffordable,5.951177626
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011133,Port Kembla Industrial,7,-0.222222222,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011134,Unanderra - Mount Kembla,15351,-0.019418716,Severely Unaffordable,7.320430962
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011545,Berkeley - Lake Heights - Cringila,14223,-0.003991597,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011546,Port Kembla - Warrawong,9744,-0.027835977,Impossibly Unaffordable,10.90774788
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10701,Dapto - Port Kembla,107011547,Windang - Primbee,4220,-0.024051804,Extreme,15.8239836
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10702,Illawarra Catchment Reserve,107021135,Illawarra Catchment Reserve,5,0,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031136,Albion Park - Macquarie Pass,22698,0.39456869,Severely Unaffordable,7.149655523
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031137,Albion Park Rail,6839,-0.018090452,Severely Unaffordable,7.509030629
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031138,Kiama,9014,0.071309722,Impossibly Unaffordable,11.76122529
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031139,Kiama Downs - Minnamurra,5959,-0.021671318,Impossibly Unaffordable,12.6059199
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031140,Kiama Hinterland - Gerringong,8084,-0.004433498,Impossibly Unaffordable,13.36194938
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031141,Shellharbour - Flinders,20479,0.090526652,Impossibly Unaffordable,10.55475388
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031142,Shellharbour - Oak Flats,10960,0.053440984,Impossibly Unaffordable,9.230273939
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10703,Kiama - Shellharbour,107031143,Warilla,20590,-0.016996085,Impossibly Unaffordable,11.19294502
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041144,Balgownie - Fairy Meadow,22124,0.011105525,Impossibly Unaffordable,11.04229892
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041145,Corrimal - Tarrawanna - Bellambi,16459,0.022552187,Impossibly Unaffordable,10.63622737
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041146,Figtree - Keiraville,23569,0.039105899,Impossibly Unaffordable,9.862186856
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041147,Helensburgh,9122,-0.007507344,Severely Unaffordable,8.848423568
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041148,Thirroul - Austinmer - Coalcliff,12081,0.018118995,Impossibly Unaffordable,13.63050624
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041150,Woonona - Bulli - Russell Vale,20827,0.003372356,Impossibly Unaffordable,11.45427239
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041548,Wollongong - East,17789,0.131759766,Severely Unaffordable,8.272646413
+1,New South Wales,1RNSW,Rest of NSW,107,Illawarra,10704,Wollongong,107041549,Wollongong - West,17352,0.004631774,Severely Unaffordable,7.737573474
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10801,Great Lakes,108011151,Bulahdelah - Stroud,5394,0.077506992,Severely Unaffordable,7.988964861
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10801,Great Lakes,108011152,Forster,14899,0.00873392,Severely Unaffordable,8.631260269
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10801,Great Lakes,108011153,Forster-Tuncurry Surrounds,7219,0.087854129,Impossibly Unaffordable,11.74414737
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10801,Great Lakes,108011154,Tuncurry,6299,-0.016242386,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10802,Kempsey - Nambucca,108021155,Kempsey,16232,0.039513289,Severely Unaffordable,5.903564319
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10802,Kempsey - Nambucca,108021156,Kempsey Surrounds,9589,0.026659529,Impossibly Unaffordable,12.60809768
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10802,Kempsey - Nambucca,108021157,Macksville - Scotts Head,5366,0.042549058,Impossibly Unaffordable,9.132387937
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10802,Kempsey - Nambucca,108021158,Nambucca Heads,7211,0.026915409,Extreme,17.30140944
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10802,Kempsey - Nambucca,108021159,Nambucca Heads Surrounds,8409,0.053627365,Impossibly Unaffordable,11.98502338
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10802,Kempsey - Nambucca,108021160,South West Rocks,5954,0.092076302,Impossibly Unaffordable,10.85157652
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10803,Lord Howe Island,108031161,Lord Howe Island,448,0.039443155,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10804,Port Macquarie,108041162,Laurieton - Bonny Hills,19482,0.085892648,Impossibly Unaffordable,11.38039529
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10804,Port Macquarie,108041164,Port Macquarie - West,23389,0.188767471,Impossibly Unaffordable,10.40656198
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10804,Port Macquarie,108041165,Port Macquarie Surrounds,5296,-0.009538059,Impossibly Unaffordable,10.69563509
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10804,Port Macquarie,108041166,Wauchope,13464,0.103154445,Severely Unaffordable,5.732540834
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10804,Port Macquarie,108041619,Port Macquarie - East,11812,0.004336366,Impossibly Unaffordable,9.392186532
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10804,Port Macquarie,108041620,Port Macquarie - South,17460,0.011880614,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10805,Taree - Gloucester,108051167,Gloucester,5366,0.029547199,Severely Unaffordable,7.802548271
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10805,Taree - Gloucester,108051168,Old Bar - Manning Point - Red Head,13202,0.125010652,Impossibly Unaffordable,11.22954563
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10805,Taree - Gloucester,108051169,Taree,21415,0.011190858,Severely Unaffordable,6.922137567
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10805,Taree - Gloucester,108051170,Taree Surrounds,13457,0.050999688,Impossibly Unaffordable,11.28626193
+1,New South Wales,1RNSW,Rest of NSW,108,Mid North Coast,10805,Taree - Gloucester,108051171,Wingham,5397,-0.015684844,Severely Unaffordable,7.119500939
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10901,Albury,109011172,Albury - East,20101,0.199844804,Severely Unaffordable,5.050620102
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10901,Albury,109011173,Albury - North,10605,0.016096579,Severely Unaffordable,5.500818969
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10901,Albury,109011174,Albury - South,10230,-0.034085544,Severely Unaffordable,6.287436937
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10901,Albury,109011175,Albury Surrounds,13133,0.082330641,Seriously Unaffordable,4.587255854
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10901,Albury,109011176,Lavington,15610,0.016540766,Seriously Unaffordable,4.386604435
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10902,Lower Murray,109021177,Hay,2880,-0.022403259,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10902,Lower Murray,109021178,Wentworth - Buronga,6775,0.064749332,Moderately Unaffordable,3.959955072
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10902,Lower Murray,109021179,Wentworth-Balranald Region,3677,-0.004602057,Moderately Unaffordable,3.283926244
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10903,Upper Murray exc. Albury,109031180,Corowa,5545,-0.003951859,Severely Unaffordable,6.82532041
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10903,Upper Murray exc. Albury,109031181,Corowa Surrounds,7507,0.070287995,Severely Unaffordable,5.196941588
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10903,Upper Murray exc. Albury,109031182,Deniliquin,7053,-0.025155494,Moderately Unaffordable,3.466159226
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10903,Upper Murray exc. Albury,109031183,Deniliquin Surrounds,6895,0.011590376,Seriously Unaffordable,4.323208961
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10903,Upper Murray exc. Albury,109031184,Moama,7596,0.173127413,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,109,Murray,10903,Upper Murray exc. Albury,109031185,Tocumwal - Finley - Jerilderie,9857,-0.006150434,Moderately Unaffordable,3.444946859
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11001,Armidale,110011186,Armidale,24386,-0.005018565,Seriously Unaffordable,4.136903313
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11001,Armidale,110011187,Armidale Surrounds - North,4650,0.021978022,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11001,Armidale,110011188,Armidale Surrounds - South,5978,-0.009280742,Severely Unaffordable,5.774281699
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11001,Armidale,110011189,Walcha,3140,-0.02241594,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11002,Inverell - Tenterfield,110021190,Glen Innes,8978,0.003464849,Severely Unaffordable,5.037329513
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11002,Inverell - Tenterfield,110021191,Inverell,12279,0.015632754,Seriously Unaffordable,4.343032218
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11002,Inverell - Tenterfield,110021192,Inverell Surrounds - East,5233,-0.011335726,Moderately Unaffordable,3.469335282
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11002,Inverell - Tenterfield,110021193,Inverell Surrounds - West,5739,-0.034650967,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11002,Inverell - Tenterfield,110021194,Tenterfield,7081,0.042243156,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11003,Moree - Narrabri,110031195,Moree,7993,-0.019023073,Affordable,2.658811687
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11003,Moree - Narrabri,110031196,Moree Surrounds,5263,-0.050171449,Affordable,1.353195139
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11003,Moree - Narrabri,110031197,Narrabri,6965,-0.025737865,Moderately Unaffordable,3.656554507
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11003,Moree - Narrabri,110031198,Narrabri Surrounds,4607,-0.04794379,Affordable,2.281222851
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041199,Gunnedah,10095,0.032208589,Seriously Unaffordable,4.207594821
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041200,Gunnedah Surrounds,4521,0.051639916,Affordable,2.996872843
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041201,Quirindi,7670,-0.014138817,Moderately Unaffordable,3.894811011
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041202,Tamworth - East,22601,0.05844612,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041203,Tamworth - North,16835,0.019314604,Severely Unaffordable,5.675724218
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041204,Tamworth - West,6442,0.065321647,Moderately Unaffordable,3.990149074
+1,New South Wales,1RNSW,Rest of NSW,110,New England and North West,11004,Tamworth - Gunnedah,110041205,Tamworth Surrounds,19833,0.037942223,Severely Unaffordable,5.396673892
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011206,Belmont - Bennetts Green,17873,-0.013522464,Severely Unaffordable,8.668517542
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011207,Belmont South - Blacksmiths,5792,0.008707767,Impossibly Unaffordable,14.16953681
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011208,Charlestown - Dudley,25944,0.035564603,Severely Unaffordable,7.304951748
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011209,Glendale - Cardiff - Hillsborough,25400,0.038175427,Severely Unaffordable,7.673894465
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011210,Mount Hutton - Windale,9677,0.029796744,Impossibly Unaffordable,9.095527602
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011211,Redhead,3746,0.009975735,Extreme,15.3703663
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011212,Swansea - Caves Beach,12984,0.062346588,Impossibly Unaffordable,9.765050626
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011213,Valentine - Eleebana,12550,0.003759098,Impossibly Unaffordable,9.904745205
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11101,Lake Macquarie - East,111011214,Warners Bay - Boolaroo,15268,0.080384942,Severely Unaffordable,8.624821083
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021215,Bolton Point - Teralba,10548,0.113833157,Severely Unaffordable,8.603388835
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021216,Bonnells Bay - Silverwater,10140,0.082177161,Impossibly Unaffordable,10.08316369
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021217,Edgeworth - Cameron Park,18059,0.154889045,Severely Unaffordable,7.887341848
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021218,Morisset - Cooranbong,20319,0.190403656,Impossibly Unaffordable,9.729786268
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021219,Toronto - Awaba,14075,0.015805427,Severely Unaffordable,8.709809844
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021220,Wangi Wangi - Rathmines,9632,0.03214745,Impossibly Unaffordable,9.465936602
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11102,Lake Macquarie - West,111021221,West Wallsend - Barnsley - Killingworth,7453,0.052683616,Severely Unaffordable,6.628484404
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031222,Adamstown - Kotara,17326,0.052420579,Severely Unaffordable,8.243698203
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031223,Beresfield - Hexham,8680,0.004164739,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031224,Hamilton - Broadmeadow,13162,0.043030351,Severely Unaffordable,8.822275749
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031225,Lambton - New Lambton,17693,0.030340089,Impossibly Unaffordable,9.283487788
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031226,Maryland - Fletcher - Minmi,17510,0.113159568,Severely Unaffordable,7.364773447
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031227,Mayfield - Warabrook,15962,0.026495177,Impossibly Unaffordable,10.28764726
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031228,Merewether - The Junction,14808,0.026835864,Impossibly Unaffordable,11.08160668
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031229,Newcastle - Cooks Hill,14264,0.162226025,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031230,Newcastle Port - Kooragang,28,0.217391304,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031231,Shortland - Jesmond,13955,0.115685961,Severely Unaffordable,8.571909125
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031232,Stockton - Fullerton Cove,9542,0.136899797,Impossibly Unaffordable,14.39321625
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031233,Wallsend - Elermore Vale,21691,0.048583583,Severely Unaffordable,7.997110552
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031234,Waratah - North Lambton,13065,0.019190264,Impossibly Unaffordable,9.068435849
+1,New South Wales,1RNSW,Rest of NSW,111,Newcastle and Lake Macquarie,11103,Newcastle,111031235,Wickham - Carrington - Tighes Hill,10211,0.170986239,Severely Unaffordable,8.315997174
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011236,Ballina,18810,0.032098765,Impossibly Unaffordable,9.003639061
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011237,Ballina Surrounds,19074,0.062973696,Severely Unaffordable,8.277192524
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011238,Bangalow,7383,0.129417164,Extreme,15.03668047
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011239,Brunswick Heads - Ocean Shores,9596,0.08002251,Impossibly Unaffordable,11.85812981
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011240,Byron Bay,11224,0.044870601,Extreme,17.37363706
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011241,Evans Head,5918,0.076783115,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011242,Lennox Head - Skennars Head,9960,0.141154904,Impossibly Unaffordable,13.47533453
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11201,Richmond Valley - Coastal,112011243,Mullumbimby,9414,0.080950741,Impossibly Unaffordable,11.2911592
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11202,Richmond Valley - Hinterland,112021244,Casino,12280,-0.018149836,Severely Unaffordable,5.512076412
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11202,Richmond Valley - Hinterland,112021245,Casino Surrounds,7577,0.046402431,Severely Unaffordable,6.472773258
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11202,Richmond Valley - Hinterland,112021246,Goonellabah,14025,0.038581161,Severely Unaffordable,6.754136416
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11202,Richmond Valley - Hinterland,112021247,Kyogle,7708,0.023366968,Severely Unaffordable,8.169111018
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11202,Richmond Valley - Hinterland,112021248,Lismore,13958,-0.094577063,Seriously Unaffordable,4.960363655
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11202,Richmond Valley - Hinterland,112021249,Lismore Surrounds,16091,0.032003592,Impossibly Unaffordable,9.600721508
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031250,Kingscliff - Fingal Head,15201,0.052700831,Extreme,15.23858589
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031251,Murwillumbah,9460,-0.001688476,Impossibly Unaffordable,10.84702683
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031252,Murwillumbah Surrounds,10690,0.056637343,Impossibly Unaffordable,14.37064244
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031253,Pottsville,14583,0.046126255,Impossibly Unaffordable,13.5308478
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031254,Tweed Heads,21283,0.052103416,Impossibly Unaffordable,10.05313176
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031550,Banora Point,16608,0.029570392,Impossibly Unaffordable,11.99263666
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031551,Terranora - North Tumbulgum,3394,0.007719715,Impossibly Unaffordable,11.10889358
+1,New South Wales,1RNSW,Rest of NSW,112,Richmond - Tweed,11203,Tweed Valley,112031552,Tweed Heads South,8574,0.02474005,Impossibly Unaffordable,10.76712872
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11301,Griffith - Murrumbidgee (West),113011256,Griffith (NSW),20690,0.008972984,Severely Unaffordable,5.441806732
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11301,Griffith - Murrumbidgee (West),113011257,Griffith Surrounds,13019,-0.005651875,Seriously Unaffordable,4.179686696
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11301,Griffith - Murrumbidgee (West),113011258,Leeton,10336,-0.001931248,Moderately Unaffordable,3.695140595
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11301,Griffith - Murrumbidgee (West),113011259,Narrandera,5901,-0.021717507,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11302,Tumut - Tumbarumba,113021260,Tumbarumba,3543,0.009977195,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11302,Tumut - Tumbarumba,113021261,Tumut,6627,0.004852161,Severely Unaffordable,6.611142277
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11302,Tumut - Tumbarumba,113021262,Tumut Surrounds,4801,0.0105241,Moderately Unaffordable,3.978326778
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031263,Cootamundra,7722,0.002596728,Moderately Unaffordable,3.925927273
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031264,Gundagai,3728,0.014697877,Seriously Unaffordable,4.167484094
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031265,Junee,6376,-0.00375,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031266,Temora,6570,-0.022466895,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031267,Wagga Wagga - East,16931,-0.009013755,Seriously Unaffordable,4.747595813
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031268,Wagga Wagga - North,6101,0.177344655,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031269,Wagga Wagga - South,23196,0.03873539,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031270,Wagga Wagga - West,11735,-0.050796732,Severely Unaffordable,5.631411261
+1,New South Wales,1RNSW,Rest of NSW,113,Riverina,11303,Wagga Wagga,113031271,Wagga Wagga Surrounds,18576,0.122145705,Severely Unaffordable,5.287367086
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011272,Berry - Kangaroo Valley,9410,0.025054466,Impossibly Unaffordable,12.8508091
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011273,Callala Bay - Currarong,3577,-0.032720389,Impossibly Unaffordable,13.29017692
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011274,Culburra Beach,5016,-0.025451719,Impossibly Unaffordable,11.44028893
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011275,Ettrema - Sassafras - Budawang,62,0.068965517,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011276,Huskisson - Vincentia,4999,0.090770238,Impossibly Unaffordable,12.67975068
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011277,North Nowra - Bomaderry,16406,0.013591993,Severely Unaffordable,6.857159103
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011278,Nowra,23650,0.087556332,Severely Unaffordable,7.169596394
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011279,St Georges Basin - Erowal Bay,15357,0.026811982,Impossibly Unaffordable,12.12871835
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011280,Sussex Inlet - Berrara,4877,0.071397188,Impossibly Unaffordable,13.54714547
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011281,Tomerong - Wandandian - Woollamia,3789,0.049875312,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011282,Ulladulla,17435,0.063239419,Impossibly Unaffordable,13.49815064
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11401,Shoalhaven,114011283,Ulladulla Surrounds,5959,0.086417502,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11402,Southern Highlands,114021284,Bowral,13455,-0.003037937,Extreme,15.28848828
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11402,Southern Highlands,114021285,Hill Top - Colo Vale,6558,0.035855315,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11402,Southern Highlands,114021286,Mittagong,11266,0.108094817,Too Small,Too Small
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11402,Southern Highlands,114021287,Moss Vale - Berrima,10999,0.054048874,Severely Unaffordable,6.88419378
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11402,Southern Highlands,114021288,Robertson - Fitzroy Falls,3881,0.026176626,Impossibly Unaffordable,12.83872799
+1,New South Wales,1RNSW,Rest of NSW,114,Southern Highlands and Shoalhaven,11402,Southern Highlands,114021289,Southern Highlands,7358,0.042800454,Impossibly Unaffordable,10.56601007
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011290,Baulkham Hills - East,25103,0.010954049,Impossibly Unaffordable,10.37907282
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011291,Baulkham Hills (West) - Bella Vista,23086,0.069291339,Impossibly Unaffordable,9.7116191
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011294,Glenhaven,6390,-0.016923077,Impossibly Unaffordable,14.79252804
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011296,West Pennant Hills,12513,-0.036052692,Extreme,17.90939654
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011553,Castle Hill - Central,8323,0.047181681,Severely Unaffordable,6.6445826
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011554,Castle Hill - East,5384,-0.064303094,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011555,Castle Hill - North,12572,0.009799197,Severely Unaffordable,6.639548704
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011556,Castle Hill - South,10787,0.039009825,Severely Unaffordable,8.649712877
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011557,Castle Hill - West,5192,-0.027715356,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011558,Cherrybrook,18948,-0.031733865,Impossibly Unaffordable,14.26642037
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011621,Kellyville - East,17679,-0.020554017,Impossibly Unaffordable,10.54623451
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11501,Baulkham Hills,115011622,Kellyville - West,13879,0.463257775,Severely Unaffordable,5.447878376
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11502,Dural - Wisemans Ferry,115021297,Dural - Kenthurst - Wisemans Ferry,22941,0.020915847,Extreme,21.28245269
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11502,Dural - Wisemans Ferry,115021298,Galston - Laughtondale,5482,0.001827485,Extreme,20.15923862
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11503,Hawkesbury,115031299,Bilpin - Colo - St Albans,2807,-0.01022567,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11503,Hawkesbury,115031300,Kurrajong Heights - Ebenezer,22436,0.00102619,Severely Unaffordable,8.839476064
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11504,Rouse Hill - McGraths Hill,115041301,Pitt Town - McGraths Hill,12043,0.072873051,Impossibly Unaffordable,9.335263362
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11504,Rouse Hill - McGraths Hill,115041623,Box Hill - Nelson,22420,4.279020485,Severely Unaffordable,8.29717667
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11504,Rouse Hill - McGraths Hill,115041624,North Kellyville,21350,0.730145867,Severely Unaffordable,7.101056121
+1,New South Wales,1GSYD,Greater Sydney,115,Sydney - Baulkham Hills and Hawkesbury,11504,Rouse Hill - McGraths Hill,115041625,Rouse Hill - Beaumont Hills,18601,0.058619316,Severely Unaffordable,7.844910499
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011303,Blacktown (East) - Kings Park,18139,0.026367906,Seriously Unaffordable,4.228723092
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011304,Blacktown (North) - Marayong,21282,0.036074193,Impossibly Unaffordable,9.984123975
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011306,Doonside - Woodcroft,23905,0.004200798,Impossibly Unaffordable,9.772833877
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011307,Lalor Park - Kings Langley,25926,-0.000809342,Impossibly Unaffordable,10.09029206
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011560,Blacktown - South,12797,-0.00590383,Impossibly Unaffordable,9.090659241
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011561,Blacktown - West,17786,0.024716253,Severely Unaffordable,8.336471017
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011626,Seven Hills - Prospect,15135,-0.006368172,Severely Unaffordable,6.651985354
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11601,Blacktown,116011627,Toongabbie - West,12215,0.075927068,Severely Unaffordable,5.760414699
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021309,Glenwood,16005,-0.027524608,Impossibly Unaffordable,9.66216742
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021562,Acacia Gardens,3714,-0.030793319,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021563,Quakers Hill,25952,0.053931124,Severely Unaffordable,7.779315933
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021628,Kellyville Ridge - The Ponds,21655,0.019538606,Impossibly Unaffordable,9.254320879
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021629,Marsden Park - Shanes Park,27263,3.376083467,Impossibly Unaffordable,9.667039416
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021630,Riverstone,18860,0.68302695,Severely Unaffordable,7.64349914
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021631,Schofields (West) - Colebee,13942,0.951294612,Severely Unaffordable,8.730328532
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021632,Schofields - East,35868,1.164765526,Moderately Unaffordable,3.822418044
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11602,Blacktown - North,116021633,Stanhope Gardens - Parklea,13185,-0.010432303,Severely Unaffordable,8.991688461
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031313,Bidwill - Hebersham - Emerton,18866,0.000106022,Impossibly Unaffordable,9.980482134
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031314,Glendenning - Dean Park,8394,-0.023726448,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031315,Hassall Grove - Plumpton,21541,-0.016302859,Severely Unaffordable,8.74512442
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031316,Lethbridge Park - Tregear,22620,0.008695652,Impossibly Unaffordable,10.62729098
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031317,Mount Druitt - Whalan,24170,0.017898505,Severely Unaffordable,6.421983708
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031318,Prospect Reservoir,16,-0.407407407,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,116,Sydney - Blacktown,11603,Mount Druitt,116031319,Rooty Hill - Minchinbury,23218,0.011853918,Severely Unaffordable,8.334168965
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011320,Banksmeadow,645,21.24137931,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011321,Botany,13776,0.088495575,Severely Unaffordable,8.866638478
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011323,Pagewood - Hillsdale - Daceyville,16059,0.19753915,Severely Unaffordable,8.807782937
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011324,Port Botany Industrial,9,0.125,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011325,Sydney Airport,23,-0.43902439,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011634,Eastlakes,8808,-0.107146477,Severely Unaffordable,8.025351715
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11701,Botany,117011635,Mascot,23008,0.185124137,Severely Unaffordable,6.711549509
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11702,Marrickville - Sydenham - Petersham,117021327,Petersham - Stanmore,20986,-0.01824476,Impossibly Unaffordable,11.5571285
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11702,Marrickville - Sydenham - Petersham,117021328,Sydenham - Tempe - St Peters,8844,0.059669303,Impossibly Unaffordable,12.18665336
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11702,Marrickville - Sydenham - Petersham,117021636,Marrickville - North,12880,0.023359288,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11702,Marrickville - Sydenham - Petersham,117021637,Marrickville - South,14497,-0.039297548,Severely Unaffordable,7.462527162
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031329,Darlinghurst,11411,-0.041414651,Severely Unaffordable,7.963815731
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031330,Erskineville - Alexandria,21139,0.105480598,Severely Unaffordable,7.752580187
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031331,Glebe - Forest Lodge,21794,0.009823001,Impossibly Unaffordable,9.349139403
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031333,Potts Point - Woolloomooloo,19653,-0.108909544,Severely Unaffordable,7.070509662
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031336,Surry Hills,17099,-0.014239594,Impossibly Unaffordable,9.408401789
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031638,Camperdown - Darlington,9609,-0.050587887,Impossibly Unaffordable,11.39774125
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031639,Chippendale,9490,0.049662648,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031640,Newtown (NSW),15548,-0.046310495,Impossibly Unaffordable,9.86096932
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031641,Pyrmont,13958,0.00229786,Severely Unaffordable,8.242158651
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031642,Redfern,15359,0.021685625,Impossibly Unaffordable,9.673672855
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031643,Rosebery - Beaconsfield,13593,0.187265263,Impossibly Unaffordable,9.414738405
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031644,Sydney (North) - Millers Point,8913,0.004394861,Extreme,20.07627779
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031645,Sydney (South) - Haymarket,23756,0.089874753,Severely Unaffordable,8.474319385
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031646,Ultimo,10044,0.127019749,Severely Unaffordable,6.464179825
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031647,Waterloo,18291,0.092260838,Severely Unaffordable,6.984037558
+1,New South Wales,1GSYD,Greater Sydney,117,Sydney - City and Inner South,11703,Sydney Inner City,117031648,Zetland,14313,0.163185697,Severely Unaffordable,8.205965208
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011339,Bondi - Tamarama - Bronte,20003,0.015329171,Severely Unaffordable,7.603450836
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011340,Bondi Beach - North Bondi,22528,-0.015900751,Impossibly Unaffordable,10.56853136
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011341,Bondi Junction - Waverly,18893,0.0298719,Impossibly Unaffordable,10.06043047
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011342,Centennial Park,0,#DIV/0!,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011344,Dover Heights,11433,-0.009872694,Impossibly Unaffordable,14.70353466
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011345,Paddington - Moore Park,15565,-0.023893139,Extreme,16.0056055
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011346,Rose Bay - Vaucluse - Watsons Bay,11857,-0.043173015,Extreme,26.04347047
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011347,Woollahra,7777,-0.039164813,Extreme,15.30366704
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011649,Bellevue Hill,15024,-0.017910838,Extreme,16.74348783
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11801,Eastern Suburbs - North,118011650,Double Bay - Darling Point,10248,-0.033663366,Extreme,15.37767228
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021564,Kensington (NSW),14318,-0.040670017,Severely Unaffordable,8.761160323
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021565,Kingsford,16380,0.045242805,Impossibly Unaffordable,9.447394678
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021566,Maroubra - North,10307,0.010490196,Impossibly Unaffordable,12.3120059
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021567,Maroubra - South,11546,0.021589099,Impossibly Unaffordable,11.77031674
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021568,Maroubra - West,10756,0.018271324,Impossibly Unaffordable,11.54361067
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021569,Randwick - North,16679,-0.03639725,Severely Unaffordable,7.872652612
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021570,Randwick - South,13545,0.00340766,Impossibly Unaffordable,9.976109378
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021651,Coogee - Clovelly,20427,-0.019488312,Severely Unaffordable,8.822016955
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021652,Malabar - La Perouse,10915,-0.042963612,Extreme,19.73809682
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021653,Matraville - Chifley,13966,0.02232633,Extreme,20.65808602
+1,New South Wales,1GSYD,Greater Sydney,118,Sydney - Eastern Suburbs,11802,Eastern Suburbs - South,118021654,South Coogee,5750,-0.027237354,Extreme,22.50012183
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011354,Bass Hill - Georges Hall,24545,0.028924754,Impossibly Unaffordable,14.00584522
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011355,Chullora,1506,0.107352941,Severely Unaffordable,6.664724287
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011356,Condell Park,13380,0.051390853,Impossibly Unaffordable,13.54200639
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011358,Padstow,17470,0.002237393,Impossibly Unaffordable,13.94356374
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011360,Revesby,18505,0.051300989,Impossibly Unaffordable,12.83990172
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011361,Yagoona - Birrong,23405,0.040314695,Impossibly Unaffordable,12.3597892
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011571,Bankstown - North,18376,0.050897861,Severely Unaffordable,7.200312914
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011572,Bankstown - South,19137,0.073122862,Severely Unaffordable,6.826679566
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011655,Greenacre - North,15221,0.031302934,Impossibly Unaffordable,12.84917636
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011656,Greenacre - South,13612,0.009193357,Extreme,16.25102456
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011657,Panania (North) - Milperra,11669,0.029557085,Impossibly Unaffordable,11.67435515
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11901,Bankstown,119011658,Panania (South) - Picnic Point,16430,0.028095864,Impossibly Unaffordable,11.46213194
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021362,Belmore - Belfield,20963,0.020693349,Impossibly Unaffordable,11.5511369
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021366,Punchbowl,22376,0.006839453,Impossibly Unaffordable,12.34819727
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021367,Roselands,15135,0.02826279,Impossibly Unaffordable,14.55163826
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021573,Lakemba,17613,-0.025020758,Severely Unaffordable,5.815484275
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021574,Wiley Park,10570,-0.024367731,Severely Unaffordable,5.784980515
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021659,Campsie - North,12541,-0.011741529,Severely Unaffordable,6.591174665
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021660,Campsie - South,9454,-0.017562091,Severely Unaffordable,6.785461411
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021661,Canterbury - South,13175,0.152063659,Severely Unaffordable,6.711706396
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021662,Earlwood,18113,-0.017892968,Extreme,16.33566603
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11902,Canterbury,119021663,Kingsgrove - North,6441,0.018339921,Extreme,16.86555643
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031370,Narwee - Beverly Hills,13975,-0.026335958,Impossibly Unaffordable,14.03428693
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031371,Oatley - Hurstville Grove,12839,-0.016394699,Impossibly Unaffordable,11.6053147
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031372,Peakhurst - Lugarno,20852,0.04270427,Impossibly Unaffordable,12.96490563
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031373,Riverwood,12175,0.009786846,Impossibly Unaffordable,9.659574671
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031374,South Hurstville - Blakehurst,26922,0.048609488,Severely Unaffordable,6.753237603
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031664,Hurstville - Central,14199,0.158062148,Severely Unaffordable,7.008474699
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031665,Hurstville - North,12701,-0.024275947,Extreme,15.40097134
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031666,Mortdale - Oatley,15217,0.001184288,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11903,Hurstville,119031667,Penshurst,10019,0.011917988,Severely Unaffordable,6.777449577
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041377,Kingsgrove (South) - Bardwell Park,13340,0.001501502,Extreme,15.87158068
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041378,Kogarah,14995,0.179223026,Severely Unaffordable,7.390470552
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041379,Kogarah Bay - Carlton - Allawah,17301,0.027802531,Severely Unaffordable,7.301223416
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041380,Monterey - Brighton-le-Sands - Kyeemagh,13690,-0.064635146,Impossibly Unaffordable,9.526372944
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041381,Rockdale - Banksia,22574,0.075157173,Severely Unaffordable,6.850765746
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041382,Sans Souci - Ramsgate,16916,-0.002064775,Impossibly Unaffordable,9.615897187
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041668,Arncliffe - Bardwell Valley,17874,0.07364248,Severely Unaffordable,7.369727306
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041669,Bexley - North,10150,-0.032504051,Impossibly Unaffordable,13.45403146
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041670,Bexley - South,16378,-0.03494196,Severely Unaffordable,6.780839844
+1,New South Wales,1GSYD,Greater Sydney,119,Sydney - Inner South West,11904,Kogarah - Rockdale,119041671,Wolli Creek,12353,0.315828718,Severely Unaffordable,6.346003645
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12001,Canada Bay,120011383,Concord - Mortlake - Cabarita,23786,0.012428705,Impossibly Unaffordable,12.25997863
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12001,Canada Bay,120011385,Drummoyne - Rodd Point,18962,-0.001158871,Impossibly Unaffordable,12.3772527
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12001,Canada Bay,120011386,Five Dock - Abbotsford,21389,-0.004885084,Impossibly Unaffordable,10.76660565
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12001,Canada Bay,120011672,Concord West - North Strathfield,13291,-0.022864285,Severely Unaffordable,6.504680682
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12001,Canada Bay,120011673,Rhodes,12518,0.016483963,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12002,Leichhardt,120021387,Balmain,15979,-0.028514105,Impossibly Unaffordable,13.93888644
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12002,Leichhardt,120021389,Lilyfield - Rozelle,14152,-0.032209533,Impossibly Unaffordable,12.98041388
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12002,Leichhardt,120021674,Annandale (NSW),9933,0.000806045,Impossibly Unaffordable,14.54171563
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12002,Leichhardt,120021675,Leichhardt,18209,0.009535954,Impossibly Unaffordable,9.787218671
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031392,Canterbury (North) - Ashbury,12497,0.032298034,Severely Unaffordable,7.124247365
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031393,Croydon Park - Enfield,18142,0.007105585,Impossibly Unaffordable,11.483042
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031394,Dulwich Hill - Lewisham,18681,0.013674101,Severely Unaffordable,7.305249749
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031395,Haberfield - Summer Hill,14007,0.000642949,Impossibly Unaffordable,13.07082871
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031396,Homebush,23020,0.151402991,Severely Unaffordable,5.512374752
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031576,Strathfield South,3712,-0.030556281,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031676,Ashfield - North,12420,-0.0296875,Severely Unaffordable,7.345055898
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031677,Ashfield - South,12873,0.039990305,Severely Unaffordable,7.379902779
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031678,Burwood (NSW),18171,0.182930799,Severely Unaffordable,8.519992878
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031679,Croydon,11314,-0.024150423,Extreme,15.6165593
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031680,Strathfield - East,18418,0.039507845,Severely Unaffordable,6.598493858
+1,New South Wales,1GSYD,Greater Sydney,120,Sydney - Inner West,12003,Strathfield - Burwood - Ashfield,120031681,Strathfield - West,8981,-0.029815275,Impossibly Unaffordable,12.54208759
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011399,Chatswood (West) - Lane Cove North,23203,0.035062676,Severely Unaffordable,6.800863494
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011401,St Leonards - Naremburn,13483,0.143984388,Severely Unaffordable,7.773957243
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011682,Artarmon,9861,-0.017437226,Impossibly Unaffordable,9.158980546
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011683,Castle Cove - Northbridge,13563,-0.017102689,Extreme,18.57859963
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011684,Chatswood - East,21456,0.042971029,Severely Unaffordable,7.669689913
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011685,Greenwich - Riverview,13152,-0.021719726,Impossibly Unaffordable,12.62945138
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011686,Lane Cove,16640,0.060007644,Seriously Unaffordable,4.847959182
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12101,Chatswood - Lane Cove,121011687,Willoughby,13392,0.017165426,Impossibly Unaffordable,9.799858534
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12102,Hornsby,121021403,Asquith - Mount Colah,23268,0.104895769,Severely Unaffordable,8.400607786
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12102,Hornsby,121021404,Berowra - Brooklyn - Cowan,11729,-0.024615385,Extreme,17.23540534
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12102,Hornsby,121021406,Normanhurst - Thornleigh - Westleigh,19799,0.024686885,Impossibly Unaffordable,11.76043148
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12102,Hornsby,121021577,Hornsby - East,12652,0.005483589,Severely Unaffordable,5.577790925
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12102,Hornsby,121021578,Hornsby - West,10794,-0.031146217,Impossibly Unaffordable,12.05305599
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12102,Hornsby,121021579,Wahroonga (West) - Waitara,12513,0.07573934,Severely Unaffordable,6.01782517
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12103,Ku-ring-gai,121031407,Gordon - Killara,23783,0.030012993,Severely Unaffordable,6.237951272
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12103,Ku-ring-gai,121031408,Lindfield - Roseville,25605,0.014581765,Extreme,15.85450839
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12103,Ku-ring-gai,121031409,Pymble,17961,0.02376881,Impossibly Unaffordable,13.71319826
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12103,Ku-ring-gai,121031410,St Ives,22724,0.032768259,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12103,Ku-ring-gai,121031411,Turramurra,20694,0.017804446,Extreme,15.32639898
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12103,Ku-ring-gai,121031412,Wahroonga (East) - Warrawee,18222,-0.013747564,Impossibly Unaffordable,14.12552242
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12104,North Sydney - Mosman,121041413,Cremorne - Cammeray,19669,-0.007217848,Impossibly Unaffordable,10.97348439
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12104,North Sydney - Mosman,121041414,Crows Nest - Waverton,18908,-0.001478665,Severely Unaffordable,8.740705137
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12104,North Sydney - Mosman,121041416,Neutral Bay - Kirribilli,18158,-0.01737107,Impossibly Unaffordable,10.24788885
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12104,North Sydney - Mosman,121041417,North Sydney - Lavender Bay,13541,0.081635913,Extreme,15.69615202
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12104,North Sydney - Mosman,121041688,Mosman - North,14353,-0.014623095,Impossibly Unaffordable,12.43358967
+1,New South Wales,1GSYD,Greater Sydney,121,Sydney - North Sydney and Hornsby,12104,North Sydney - Mosman,121041689,Mosman - South,14900,-0.035848324,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12201,Manly,122011418,Balgowlah - Clontarf - Seaforth,20884,-0.014673272,Impossibly Unaffordable,13.44236832
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12201,Manly,122011419,Manly - Fairlight,24289,0.025111843,Impossibly Unaffordable,11.57019264
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12202,Pittwater,122021420,Avalon - Palm Beach,13188,0.006794412,Extreme,20.46291652
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12202,Pittwater,122021421,Bayview - Elanora Heights,11332,-0.002464789,Extreme,18.4961227
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12202,Pittwater,122021422,Newport - Bilgola,13846,-0.008521303,Impossibly Unaffordable,14.64478863
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12202,Pittwater,122021690,Mona Vale - Warriewood (North),14944,0.016114775,Impossibly Unaffordable,14.61016491
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12202,Pittwater,122021691,North Narrabeen - Warriewood (South),11056,0.011065386,Impossibly Unaffordable,13.61396675
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031424,Beacon Hill - Narraweena,14535,-0.017041996,Extreme,15.18008448
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031425,Cromer,8282,0.031510773,Impossibly Unaffordable,13.7190342
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031427,Forestville - Killarney Heights,13425,0.006749156,Impossibly Unaffordable,14.12341703
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031429,Freshwater - Brookvale,23255,0.029848102,Severely Unaffordable,7.99307893
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031430,Manly Vale - Allambie Heights,17936,0.002683363,Impossibly Unaffordable,11.08708276
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031432,Terrey Hills - Duffys Forest,3629,-0.058869295,Extreme,20.22072185
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031692,Belrose,8786,-0.015132833,Extreme,15.81603974
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031693,Collaroy - Collaroy Plateau,14155,-0.014961726,Impossibly Unaffordable,12.52364763
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031694,Dee Why (South) - North Curl Curl,9396,0.002774813,Impossibly Unaffordable,14.40248392
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031695,Dee Why - North,18997,0.05768053,Severely Unaffordable,6.18476183
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031696,Frenchs Forest - Oxford Falls,17622,0.016380205,Impossibly Unaffordable,13.09849862
+1,New South Wales,1GSYD,Greater Sydney,122,Sydney - Northern Beaches,12203,Warringah,122031697,Narrabeen - Wheeler Heights,11215,-0.028499653,Impossibly Unaffordable,10.94107026
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12301,Camden,123011433,Camden - Ellis Lane,13397,-0.003199405,Severely Unaffordable,7.761008761
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12301,Camden,123011698,Currans Hill,7365,0.220178926,Severely Unaffordable,7.347130898
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12301,Camden,123011699,Elderslie - Narellan,14666,0.108038682,Severely Unaffordable,7.426373328
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12301,Camden,123011700,Harrington Park,11441,0.015533464,Severely Unaffordable,8.115563667
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12301,Camden,123011701,Mount Annan,19501,-0.004847928,Severely Unaffordable,7.301520626
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12301,Camden,123011702,Spring Farm,11379,0.529641081,Severely Unaffordable,7.386786039
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021436,Bradbury - Wedderburn,20701,0.027242954,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021437,Campbelltown - Woodbine,24397,0.165925926,Severely Unaffordable,6.160736966
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021438,Claymore - Eagle Vale - Raby,20449,-0.022093635,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021439,Holsworthy Military Area,3,0,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021441,Leumeah - Minto Heights,17155,0.013050667,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021443,Minto - St Andrews,21952,-0.002045734,Impossibly Unaffordable,9.391296731
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021444,Rosemeadow - Glen Alpine,22207,0.037370953,Severely Unaffordable,6.700187252
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021703,Denham Court - Bardia,20619,1.251719996,Severely Unaffordable,7.798604813
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021704,Glenfield,10816,0.024242424,Severely Unaffordable,8.140033758
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021705,Ingleburn,17167,0.001458406,Severely Unaffordable,8.199051147
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12302,Campbelltown (NSW),123021706,Macquarie Fields,14477,0.001452684,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12303,Wollondilly,123031445,Bargo,6148,0.023984011,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12303,Wollondilly,123031446,Douglas Park - Appin,12493,0.14551623,Impossibly Unaffordable,9.100536665
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12303,Wollondilly,123031447,Picton - Tahmoor - Buxton,21462,0.177807046,Severely Unaffordable,6.573292474
+1,New South Wales,1GSYD,Greater Sydney,123,Sydney - Outer South West,12303,Wollondilly,123031448,The Oaks - Oakdale,10370,0.060218792,Impossibly Unaffordable,9.173155264
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011449,Blackheath - Megalong Valley,5830,0.008301626,Impossibly Unaffordable,10.28862674
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011450,Blaxland - Warrimoo - Lapstone,19241,-0.006044013,Impossibly Unaffordable,9.02452048
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011451,Blue Mountains - North,9,-0.181818182,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011452,Katoomba - Leura,13438,-0.012492651,Impossibly Unaffordable,11.67680822
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011453,Lawson - Hazelbrook - Linden,11511,-0.002512998,Severely Unaffordable,8.304854199
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011454,Springwood - Winmalee,22137,-0.001758658,Severely Unaffordable,7.469236271
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12401,Blue Mountains,124011455,Wentworth Falls,6438,0.002959963,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12402,Blue Mountains - South,124021456,Blue Mountains - South,7,0.166666667,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031457,Cambridge Park,16363,0.010560771,Severely Unaffordable,8.52240165
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031459,Emu Plains - Leonay,13828,-0.030566461,Severely Unaffordable,8.759429177
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031460,Glenmore Park - Regentville,21270,-0.013908206,Severely Unaffordable,8.24435253
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031461,Jamisontown - South Penrith,17589,0.002165119,Severely Unaffordable,8.293686095
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031462,Kingswood - Werrington,27206,0.177035563,Severely Unaffordable,5.118444184
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031463,Mulgoa - Luddenham - Orchard Hills,13127,0.153717701,Severely Unaffordable,5.058968582
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031464,Penrith,19833,0.2220716,Severely Unaffordable,6.441721148
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031465,Warragamba - Silverdale,7314,0.276439791,Impossibly Unaffordable,12.03773681
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031707,Cranebrook - Castlereagh,17326,-0.002130968,Severely Unaffordable,6.739620999
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12403,Penrith,124031708,Jordan Springs - Llandilo,15286,0.361175423,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12404,Richmond - Windsor,124041466,Richmond - Clarendon,16312,0.104027073,Severely Unaffordable,8.10141735
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12404,Richmond - Windsor,124041467,Windsor - Bligh Park,15433,-0.009562315,Severely Unaffordable,7.80870831
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12404,Richmond - Windsor,124041468,Yarramundi - Londonderry,7689,0.007996854,Impossibly Unaffordable,14.58686827
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12405,St Marys,124051469,Erskine Park,6459,-0.027112517,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12405,St Marys,124051470,St Clair,20377,-0.000882569,Impossibly Unaffordable,9.006391039
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12405,St Marys,124051580,Colyton - Oxley Park,13697,0.090786016,Severely Unaffordable,8.513831702
+1,New South Wales,1GSYD,Greater Sydney,124,Sydney - Outer West and Blue Mountains,12405,St Marys,124051581,St Marys - North St Marys,18605,0.075184928,Severely Unaffordable,7.231414812
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011475,Rookwood Cemetery,5,0.25,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011582,Auburn - Central,21283,0.057960929,Severely Unaffordable,7.742131212
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011583,Auburn - North,12016,-0.010051079,Severely Unaffordable,6.484287468
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011584,Auburn - South,9330,0.004630128,Impossibly Unaffordable,12.69264261
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011585,Berala,8864,-0.027003293,Impossibly Unaffordable,11.07711464
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011586,Lidcombe,23949,0.119373685,Severely Unaffordable,8.347128083
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011587,Regents Park,5301,-0.011744966,Impossibly Unaffordable,13.09692527
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011709,Silverwater - Newington,9283,-0.089187598,Severely Unaffordable,6.85844477
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12501,Auburn,125011710,Wentworth Point - Sydney Olympic Park,23523,0.430491365,Severely Unaffordable,6.617159175
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12502,Carlingford,125021477,Ermington - Rydalmere,26490,0.101363712,Impossibly Unaffordable,13.76842491
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12502,Carlingford,125021478,Oatlands - Dundas Valley,19270,0.004797163,Impossibly Unaffordable,14.60137057
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12502,Carlingford,125021711,Carlingford - East,11991,0.017738924,Impossibly Unaffordable,9.40186367
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12502,Carlingford,125021712,Carlingford - West,20603,0.078747578,Severely Unaffordable,5.689751601
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031479,Chester Hill - Sefton,21694,0.057315528,Extreme,15.98092774
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031480,Fairfield - East,16206,-0.014832827,Impossibly Unaffordable,12.7874177
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031481,Granville - Clyde,24966,0.066740728,Severely Unaffordable,6.728737071
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031483,Guildford - South Granville,23787,0.034307331,Impossibly Unaffordable,12.65517624
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031484,Guildford West - Merrylands West,24554,0.064972241,Impossibly Unaffordable,11.88182883
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031486,Smithfield Industrial,13,0.083333333,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031487,Yennora Industrial,13,0,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031713,Greystanes - South,16921,0.002310153,Impossibly Unaffordable,11.55816601
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031714,Merrylands - Holroyd,25807,0.078617404,Severely Unaffordable,7.2937009
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031715,Pemulwuy - Greystanes (North),11060,0.005180405,Impossibly Unaffordable,10.56173948
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12503,Merrylands - Guildford,125031716,South Wentworthville,7629,0.043496102,Impossibly Unaffordable,9.164222874
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041489,North Parramatta,23626,-0.025812304,Severely Unaffordable,5.255870811
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041490,North Rocks,8692,0.035131595,Impossibly Unaffordable,13.87497798
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041491,Northmead,21706,-0.006272032,Severely Unaffordable,5.189506229
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041493,Toongabbie - Constitution Hill,23836,0.023267794,Impossibly Unaffordable,10.75924412
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041494,Winston Hills,11207,-0.002225783,Impossibly Unaffordable,11.09102108
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041588,Pendle Hill - Girraween,14328,0.015954052,Severely Unaffordable,8.633482549
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041589,Wentworthville - Westmead,23666,0.159245653,Severely Unaffordable,5.454749665
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041717,Parramatta - North,14413,0.210769489,Impossibly Unaffordable,11.60583245
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041718,Parramatta - South,11111,0.00090082,Severely Unaffordable,5.298066908
+1,New South Wales,1GSYD,Greater Sydney,125,Sydney - Parramatta,12504,Parramatta,125041719,Rosehill - Harris Park,10077,-0.004740741,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12601,Pennant Hills - Epping,126011496,Pennant Hills - Cheltenham,22147,0.007093811,Impossibly Unaffordable,12.4055178
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12601,Pennant Hills - Epping,126011720,Epping (East) - North Epping,15616,0.140270172,Severely Unaffordable,6.36954508
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12601,Pennant Hills - Epping,126011721,Epping (NSW) - West,19616,0.048479341,Severely Unaffordable,7.099229529
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021498,Gladesville - Huntleys Point,16053,0.036212239,Severely Unaffordable,8.922873604
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021499,Hunters Hill - Woolwich,10143,-0.043293718,Extreme,17.12658303
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021500,Macquarie Park - Marsfield,28025,0.168000333,Severely Unaffordable,7.004165689
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021501,North Ryde - East Ryde,16263,0.090086467,Impossibly Unaffordable,14.08253456
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021503,West Ryde - Meadowbank,21827,0.048115246,Severely Unaffordable,6.428261934
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021590,Putney,4181,-0.01762218,Extreme,26.90430007
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021722,Denistone,7143,-0.0132615,Extreme,18.0035773
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021723,Eastwood,20024,0.029352799,Extreme,17.16034783
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021724,Ryde - North,21507,0.009102426,Severely Unaffordable,7.315872787
+1,New South Wales,1GSYD,Greater Sydney,126,Sydney - Ryde,12602,Ryde - Hunters Hill,126021725,Ryde - South,13038,0.213062895,Severely Unaffordable,5.729665403
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011504,Ashcroft - Busby - Miller,18224,0.000439174,Impossibly Unaffordable,11.6050887
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011505,Austral - Greendale,19432,0.96959254,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011592,Badgerys Creek,23,-0.206896552,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011593,Cecil Hills,6848,-0.043174514,Impossibly Unaffordable,9.858927013
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011594,Green Valley,12800,-0.021631124,Impossibly Unaffordable,10.31620798
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011595,Hinchinbrook,13035,-0.024253312,Severely Unaffordable,8.694631098
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011596,Hoxton Park - Carnes Hill - Horningsea Park,14031,0.075254809,Severely Unaffordable,8.218528809
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011597,West Hoxton - Middleton Grange,17840,0.045537127,Severely Unaffordable,8.842759122
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011726,Cobbitty - Bringelly,5773,0.385409167,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011727,Gledswood Hills - Gregory Hills,19400,0.870420363,Severely Unaffordable,6.735515512
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011728,Leppington - Catherine Field,19426,0.971582259,Severely Unaffordable,8.164886138
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12701,Bringelly - Green Valley,127011729,Oran Park,24055,0.969783819,Severely Unaffordable,6.216353653
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021509,Bonnyrigg Heights - Bonnyrigg,17421,0.012672208,Impossibly Unaffordable,11.23276477
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021510,Bossley Park - Abbotsbury,19723,-0.014047191,Impossibly Unaffordable,10.85673376
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021511,Cabramatta - Lansvale,24373,-0.036106937,Severely Unaffordable,5.824571891
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021512,Cabramatta West - Mount Pritchard,18536,0.000269818,Impossibly Unaffordable,13.80702544
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021513,Canley Vale - Canley Heights,22465,-0.003460054,Extreme,15.03098938
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021514,Edensor Park,10192,-0.031730952,Impossibly Unaffordable,14.85456876
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021515,Fairfield,19044,-0.00371436,Impossibly Unaffordable,11.79907036
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021516,Fairfield - West,22025,0.035885618,Impossibly Unaffordable,14.10165109
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021517,Greenfield Park - Prairiewood,8796,-0.013901345,Impossibly Unaffordable,13.19151002
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021518,Horsley Park - Kemps Creek,4193,-0.078461538,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021519,Smithfield - Wetherill Park,20128,0.023180155,Extreme,16.43024255
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021520,St Johns Park - Wakeley,11178,-0.009306036,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12702,Fairfield,127021521,Wetherill Park Industrial,39,0.026315789,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031522,Casula,16801,0.010647257,Severely Unaffordable,7.125646937
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031523,Chipping Norton - Moorebank,21851,0.057442896,Impossibly Unaffordable,10.08342851
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031524,Holsworthy - Wattle Grove,21269,-0.018323641,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031599,Lurnea - Cartwright,13522,0.06791976,Impossibly Unaffordable,13.00996754
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031601,Warwick Farm,6482,0.026932826,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031730,Edmondson Park,16918,1.1417901,Severely Unaffordable,6.674129767
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031731,Liverpool - East,20362,0.219427476,Severely Unaffordable,6.762697359
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031732,Liverpool - West,14883,0.059439066,Impossibly Unaffordable,10.70260399
+1,New South Wales,1GSYD,Greater Sydney,127,Sydney - South West,12703,Liverpool,127031733,Prestons,15535,-0.03081914,Impossibly Unaffordable,10.87711759
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011529,Gymea - Grays Point,18647,0.02456044,Impossibly Unaffordable,10.10507934
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011530,Miranda - Yowie Bay,22406,0.132874912,Severely Unaffordable,7.904591225
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011531,Sylvania - Taren Point,16532,-0.004216359,Impossibly Unaffordable,13.7193677
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011602,Caringbah,13761,0.083713971,Severely Unaffordable,8.414114568
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011603,Caringbah South,13506,0.05211498,Impossibly Unaffordable,14.30749806
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011604,Cronulla - Kurnell - Bundeena,25379,0.027739532,Extreme,17.36430887
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011605,Lilli Pilli - Port Hacking - Dolans Bay,3366,0.005376344,Impossibly Unaffordable,11.95877591
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12801,Cronulla - Miranda - Caringbah,128011606,Woolooware - Burraneer,9535,0.122160763,Severely Unaffordable,7.257875299
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021533,Heathcote - Waterfall,6712,-0.005040024,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021534,Illawong - Alfords Point,10593,-0.006657914,Impossibly Unaffordable,10.08503055
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021535,Menai - Lucas Heights - Woronora,20901,-0.024730531,Severely Unaffordable,8.221304333
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021536,Oyster Bay - Como - Jannali,22773,0.026828388,Impossibly Unaffordable,10.89364525
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021537,Royal National Park,45,0.184210526,Too Small,Too Small
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021538,Sutherland - Kirrawee,24447,0.091432653,Severely Unaffordable,8.299023985
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021607,Engadine,17720,0.015938539,Severely Unaffordable,8.781195155
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021608,Loftus - Yarrawarrah,7424,0,Impossibly Unaffordable,10.07740803
+1,New South Wales,1GSYD,Greater Sydney,128,Sydney - Sutherland,12802,Sutherland - Menai - Heathcote,128021609,Woronora Heights,3598,-0.005527916,Impossibly Unaffordable,10.96413588
